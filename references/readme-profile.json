@@ -1,0 +1,84 @@
+{
+  "skill_description": "XXD Panel 075｜Dark Crayon Sketch: redraws only the key identifying features of a photo as a loose, simple dark-crayon sketch with imperfect, lightly repeated and corrected strokes that still keep proportion, direction, structure and pose accurate, set on textured off-white handmade paper over one soft, irregular, low-saturation colour patch matched to the photo's overall tone, with faint Risograph grain, a quiet muted Morandi-like feel, large whitespace and a few short English words or phrases in small, slightly misprinted typewriter type like private notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Text in the design is short English. Use when the user invokes xxd-panel-075 or asks for dark crayon sketch, muted risograph or quiet handmade-paper illustration from a photo.",
+  "short_description": "深色蜡笔稿：在米白手工纸和一块柔和色域上，用深色蜡笔留下照片最值得记住的一笔",
+  "zh-CN": {
+    "name": "深色蜡笔稿",
+    "tagline": "用深色蜡笔在米白手工纸上，留下照片里最值得记住的那一笔。",
+    "look": "照片只留下最关键的识别特征，用简单松散的深色蜡笔重新画出，笔触不完美、带一点重复修正，但比例、方向和姿态是准的。主体下面铺着一块不规则的低饱和色块，颜色呼应原照片的整体色调，只负责托住主体。底是带肌理的米白手工纸，整体有淡淡的 Risograph 颗粒，安静、偏灰、带点怀旧，大片留白。文字是几个简短的英文词或短句，用小号、略带印字误差的打字机字，像私人注记。",
+    "traits": ["深色蜡笔", "米白手工纸", "不规则低饱和色块", "Risograph颗粒", "大量留白", "打字机注记"],
+    "good": [
+      "轮廓简单、姿态明确的主体：一只坐着的猫、一把椅子、一个背影",
+      "安静的日常物件：一只杯子、一辆停着的自行车、一盏台灯",
+      "色调本身柔和的照片：阴天的海边、清晨的街道、浅色房间"
+    ],
+    "poor": [
+      "需要精细细节或写实还原的图：产品图、建筑立面、人像精修",
+      "色彩鲜艳热闹的照片：游乐园、彩色市集、霓虹夜景",
+      "想要中文标题、粗黑漫画线、鲜艳撞色或复杂背景的需求"
+    ]
+  },
+  "en": {
+    "name": "Dark Crayon Sketch",
+    "tagline": "Leaves the one mark worth remembering from your photo in dark crayon on off-white handmade paper.",
+    "look": "Only the key identifying features are kept and redrawn in a loose, simple dark crayon sketch with imperfect strokes and a few repeated corrections, while proportion, direction and pose stay accurate. Under the subject lies one irregular, low-saturation colour patch that echoes the photo's overall tone and simply holds it up. The ground is textured off-white handmade paper with faint Risograph grain: quiet, muted and a little nostalgic, with large empty areas. The text is a few short English words or phrases in small, slightly misprinted typewriter type, like private notes.",
+    "traits": ["Dark crayon", "Off-white handmade paper", "Irregular muted colour patch", "Risograph grain", "Generous whitespace", "Typewriter notes"],
+    "good": [
+      "Simple outlines with a clear pose: a sitting cat, a chair, a figure seen from behind",
+      "Quiet everyday objects: a cup, a parked bicycle, a desk lamp",
+      "Photos that are already soft in tone: an overcast beach, an early-morning street, a pale room"
+    ],
+    "poor": [
+      "Images that need fine detail or realism: product shots, building facades, retouched portraits",
+      "Bright, busy, colourful photos: amusement parks, colourful markets, neon nights",
+      "Requests for Chinese titles, thick black comic lines, loud contrasting colour or a full background"
+    ]
+  },
+  "ja": {
+    "name": "ダーククレヨン画稿",
+    "tagline": "写真のいちばん覚えておきたい一筆を、生成りの手漉き紙に濃い色のクレヨンで残します。",
+    "look": "写真からは見分けに必要な特徴だけを残し、簡潔でゆるい濃色クレヨンのスケッチで描き直します。筆致は不完全で少し描き直しの重なりがありますが、比率、向き、姿勢は正確です。主役の下には、写真全体の色調に呼応する不規則で彩度の低い色面が一つ敷かれ、主役を支えるだけの役割をします。地は質感のある生成りの手漉き紙で、うっすらリソグラフの粒子があり、静かで灰みがかり、少し懐かしく、余白は大きくとられます。文字は短い英単語や短い句を数個、小さく少し印字のずれたタイプライター書体で、個人的なメモのように置きます。",
+    "traits": ["濃色クレヨン", "生成りの手漉き紙", "不規則な低彩度の色面", "リソグラフの粒子", "たっぷりの余白", "タイプライターの注記"],
+    "good": [
+      "輪郭が簡単で姿勢がはっきりした主役：座っている猫、椅子、後ろ姿",
+      "静かな日用品：カップ、止めてある自転車、デスクランプ",
+      "もともと色調の柔らかな写真：曇りの海辺、早朝の通り、淡い色の部屋"
+    ],
+    "poor": [
+      "細かな描写や写実的な再現が必要な画像：商品写真、建物の立面、レタッチした人物写真",
+      "色鮮やかでにぎやかな写真：遊園地、カラフルな市場、ネオンの夜",
+      "中国語のタイトル、太い黒の漫画線、派手な配色、描き込んだ背景を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "어두운 크레용 스케치",
+    "tagline": "사진에서 가장 기억할 만한 한 획을 미색 한지 위에 짙은 크레용으로 남깁니다.",
+    "look": "사진에서 알아보는 데 꼭 필요한 특징만 남겨 간결하고 느슨한 짙은 색 크레용 스케치로 다시 그립니다. 획은 완벽하지 않고 고쳐 그은 겹침이 조금 있지만 비율, 방향, 자세는 정확합니다. 주인공 아래에는 원래 사진의 전체 색조와 어울리는 불규칙한 저채도 색면 하나가 깔려 주인공을 받치는 역할만 합니다. 바탕은 결이 있는 미색 수제 종이에 옅은 리소그래프 입자가 있어 조용하고 회색빛이 돌며 조금 아련하고, 여백이 넓습니다. 글자는 짧은 영어 단어나 구절 몇 개를 작고 살짝 인쇄가 어긋난 타자기 서체로, 개인 메모처럼 놓습니다.",
+    "traits": ["짙은 크레용", "미색 수제 종이", "불규칙한 저채도 색면", "리소그래프 입자", "넓은 여백", "타자기 메모"],
+    "good": [
+      "윤곽이 단순하고 자세가 분명한 주인공: 앉아 있는 고양이, 의자, 뒷모습",
+      "조용한 일상 사물: 컵, 세워 둔 자전거, 탁상 스탠드",
+      "원래 색조가 부드러운 사진: 흐린 날 바닷가, 이른 아침 거리, 밝은 색 방"
+    ],
+    "poor": [
+      "세밀한 묘사나 사실적 재현이 필요한 이미지: 제품 사진, 건물 입면, 보정한 인물 사진",
+      "색이 화려하고 북적이는 사진: 놀이공원, 알록달록한 시장, 네온 야경",
+      "중국어 제목, 굵은 검은 만화 선, 강한 원색 대비, 꽉 찬 배경을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "رسم بأقلام شمعية داكنة",
+    "tagline": "يترك الأثر الأجدر بالتذكّر من صورتك بقلم شمعي داكن على ورق يدوي بلون الأبيض المائل إلى الكريم.",
+    "look": "لا يُبقى إلا على السمات الأساسية التي يُعرف بها العنصر، ويُعاد رسمها بقلم شمعي داكن في رسم سريع بسيط ومرتخٍ، ضرباته غير كاملة وفيها تصحيحات متكررة قليلة، مع بقاء النسب والاتجاه والوضعية دقيقة. تحت العنصر بقعة لونية واحدة غير منتظمة خافتة التشبّع، تتجاوب مع النبرة العامة للصورة ولا وظيفة لها إلا حمله. الأرضية ورق يدوي محبّب بلون الأبيض المائل إلى الكريم، مع حبيبات ريزوغراف خفيفة: هادئة ومائلة إلى الرمادي وفيها حنين خفيف، ومساحات فارغة واسعة. والنص بضع كلمات أو عبارات إنجليزية قصيرة بحرف آلة كاتبة صغير فيه انحرافات طباعية طفيفة، كملاحظات شخصية.",
+    "traits": ["قلم شمعي داكن", "ورق يدوي فاتح", "بقعة لونية خافتة غير منتظمة", "حبيبات ريزوغراف", "فراغ واسع", "ملاحظات بالآلة الكاتبة"],
+    "good": [
+      "عناصر بسيطة المحيط واضحة الوضعية: قطة جالسة، كرسي، شخص من الخلف",
+      "أشياء يومية هادئة: فنجان، دراجة مركونة، مصباح مكتب",
+      "صور هادئة الألوان أصلاً: شاطئ في يوم غائم، شارع في الصباح الباكر، غرفة بألوان فاتحة"
+    ],
+    "poor": [
+      "صور تحتاج إلى تفاصيل دقيقة أو واقعية: صور المنتجات، واجهات المباني، صور شخصية معدّلة",
+      "صور زاهية صاخبة الألوان: مدن الملاهي، الأسواق الملوّنة، ليالي النيون",
+      "طلب عناوين صينية أو خطوط كوميكس سوداء سميكة أو ألوان متصادمة صارخة أو خلفية كاملة"
+    ]
+  }
+}
