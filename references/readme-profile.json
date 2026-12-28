@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 075｜Dark Crayon Sketch: redraws only the key identifying features of a photo as a loose, simple dark-crayon sketch with imperfect, lightly repeated and corrected strokes that still keep proportion, direction, structure and pose accurate, set on textured off-white handmade paper over one soft, irregular, low-saturation colour patch matched to the photo's overall tone, with faint Risograph grain, a quiet muted Morandi-like feel, large whitespace and a few short English words or phrases in small, slightly misprinted typewriter type like private notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Text in the design is short English. Use when the user invokes xxd-panel-075 or asks for dark crayon sketch, muted risograph or quiet handmade-paper illustration from a photo.",
-  "short_description": "深色蜡笔稿：在米白手工纸和一块柔和色域上，用深色蜡笔留下照片最值得记住的一笔",
+  "short_description": "不规则淡彩·深色蜡笔速写·衣柜香片：在米白手工纸和一块柔和色域上，用深色蜡笔留下照片最值得记住的一笔",
   "zh-CN": {
-    "name": "深色蜡笔稿",
+    "name": "不规则淡彩·深色蜡笔速写·衣柜香片",
+    "old_name": "深色蜡笔稿",
+    "open": "米白纸上抹一团毛边淡彩，再用黑蜡笔松松勾出花和山。角落敲上几行打字机英文。",
+    "points": [
+      {
+        "title": "花苞和花茎都出了格",
+        "text": "黄玫瑰那张，浅黄灰底色没包严。右边花苞探出色块外，左下花茎也伸到白纸上。这么一越界，花枝不像被框住，倒像直接长在纸上。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "打字机正经，蜡笔却偷懒",
+        "text": "莫奈睡莲那张，莲叶是黑蜡笔划出的毛糙横线，断断续续的。上方却拿打字机敲出画家全名和名言。字敲得像正经引文，池塘却几笔糊弄，凑一块反倒挺逗。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "原词里有个词叫「停笔」，意思是画到认得出来就收手。花瓣勾几片，剩下的让色块替它补上。线一少，画面才松得下来，手绘的劲头也留得住。画旧椅子也一样：椅背勾全，椅脚带过。",
+    "trick_prompt": "米白手工纸底，铺一块低饱和不规则色块承托主体；松散深色蜡笔速写勾线，带淡淡孔版印刷颗粒；角落配小型打字机英文短注，留大片空白。",
+    "when": "色调柔和、轮廓舒展的照片都适合：带叶的花、池塘，或山路上的背影。",
     "tagline": "用深色蜡笔在米白手工纸上，留下照片里最值得记住的那一笔。",
     "look": "照片只留下最关键的识别特征，用简单松散的深色蜡笔重新画出，笔触不完美、带一点重复修正，但比例、方向和姿态是准的。主体下面铺着一块不规则的低饱和色块，颜色呼应原照片的整体色调，只负责托住主体。底是带肌理的米白手工纸，整体有淡淡的 Risograph 颗粒，安静、偏灰、带点怀旧，大片留白。文字是几个简短的英文词或短句，用小号、略带印字误差的打字机字，像私人注记。",
     "traits": ["深色蜡笔", "米白手工纸", "不规则低饱和色块", "Risograph颗粒", "大量留白", "打字机注记"],
