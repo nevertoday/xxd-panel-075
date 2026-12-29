@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 075｜Dark Crayon Sketch: redraws only the key identifying features of a photo as a loose, simple dark-crayon sketch with imperfect, lightly repeated and corrected strokes that still keep proportion, direction, structure and pose accurate, set on textured off-white handmade paper over one soft, irregular, low-saturation colour patch matched to the photo's overall tone, with faint Risograph grain, a quiet muted Morandi-like feel, large whitespace and a few short English words or phrases in small, slightly misprinted typewriter type like private notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Text in the design is short English. Use when the user invokes xxd-panel-075 or asks for dark crayon sketch, muted risograph or quiet handmade-paper illustration from a photo.",
+  "skill_description": "XXD Panel 075｜Irregular Pale Wash · Dark Crayon Sketch · Wardrobe Sachet: redraws only the key identifying features of a photo as a loose, simple dark-crayon sketch with imperfect, lightly repeated and corrected strokes that still keep proportion, direction, structure and pose accurate, set on textured off-white handmade paper over one soft, irregular, low-saturation colour patch matched to the photo's overall tone, with faint Risograph grain, a quiet muted Morandi-like feel, large whitespace and a few short English words or phrases in small, slightly misprinted typewriter type like private notes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Text in the design is short English. Use when the user invokes xxd-panel-075 or asks for dark crayon sketch, muted risograph or quiet handmade-paper illustration from a photo. Formerly Dark Crayon Sketch.",
   "short_description": "不规则淡彩·深色蜡笔速写·衣柜香片：在米白手工纸和一块柔和色域上，用深色蜡笔留下照片最值得记住的一笔",
   "zh-CN": {
     "name": "不规则淡彩·深色蜡笔速写·衣柜香片",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Dark Crayon Sketch",
+    "name": "Irregular Pale Wash · Dark Crayon Sketch · Wardrobe Sachet",
+    "old_name": "Dark Crayon Sketch",
+    "open": "A rough-edged pale wash lies on ivory paper, with flowers and mountains loosely sketched in black crayon. A few lines of typewriter text sit in the corner.",
+    "points": [
+      {
+        "title": "The bud and stem step outside",
+        "text": "In the yellow-rose illustration, the pale yellow-grey wash does not quite cover everything. The bud on the right pokes out beyond the patch, and the stem at the bottom left reaches onto the bare paper. Stepping over the edge like that keeps the branch from feeling boxed in, so it looks as though it is growing right on the paper.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "Serious typewriter, lazy crayon",
+        "text": "In Monet's Water Lilies, the lily pads are just rough, broken horizontal lines in black crayon. Above them, though, the painter's full name and a quote appear in typewriter lettering. Formal, bookish typewriter text sitting above a pond dashed off in a few lazy strokes makes for an unexpectedly funny pairing.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "The original brief uses the phrase “deliberate stopping”, meaning you put the pen down as soon as a shape is recognisable. Sketch a handful of petals and let the wash do the rest. Fewer lines loosen the whole page and keep the punch of a hand-drawn sketch. Try the same on an old chair: finish the backrest, then just hint at the legs.",
+    "trick_prompt": "Ivory handmade paper ground with a low-saturation, irregular wash patch supporting the subject; loose dark crayon sketch outlines with a faint Risograph grain; a short, small typewriter note in English in the corner, with generous whitespace.",
+    "when": "Suits photos with soft tones and open, relaxed outlines: flowers with leaves, a pond, or someone seen from behind on a mountain path.",
     "tagline": "Leaves the one mark worth remembering from your photo in dark crayon on off-white handmade paper.",
     "look": "Only the key identifying features are kept and redrawn in a loose, simple dark crayon sketch with imperfect strokes and a few repeated corrections, while proportion, direction and pose stay accurate. Under the subject lies one irregular, low-saturation colour patch that echoes the photo's overall tone and simply holds it up. The ground is textured off-white handmade paper with faint Risograph grain: quiet, muted and a little nostalgic, with large empty areas. The text is a few short English words or phrases in small, slightly misprinted typewriter type, like private notes.",
     "traits": ["Dark crayon", "Off-white handmade paper", "Irregular muted colour patch", "Risograph grain", "Generous whitespace", "Typewriter notes"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ダーククレヨン画稿",
-    "tagline": "写真のいちばん覚えておきたい一筆を、生成りの手漉き紙に濃い色のクレヨンで残します。",
+    "name": "不規則な淡彩・黒クレヨンのスケッチ・クローゼットのサシェ",
+    "old_name": "ダーククレヨン画稿",
+    "open": "アイボリーの紙に、縁のかすれた淡彩をさっと広げ、黒いクレヨンで花や山をゆるくスケッチします。隅にタイプライター書体の英文を数行添えます。",
+    "points": [
+      {
+        "title": "色面からはみ出すつぼみと茎",
+        "text": "黄色いバラの1枚では、淡い黄灰色の淡彩が花をきっちり収めていません。右のつぼみは色面からはみ出し、左下の茎も地の紙まで伸びています。こうしてはみ出すと、枠に閉じ込められた感じがなくなり、紙から直接生えてきたように見えます。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "まじめなタイプ文字と、サボり気味のクレヨン",
+        "text": "モネの《睡蓮》の1枚では、睡蓮の葉が黒いクレヨンのかすれた横線で、途切れ途切れに描かれています。ところが上には、タイプライター書体で画家のフルネームと名言が打ってあります。引用文みたいにまじめな文字と、ささっと数本の線で済ませたような池が並んでいて、そのずれがかえってユーモラスです。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "元のプロンプトには「描き止め」という言葉があり、何かわかるところで手を止めるという意味です。花びらを何枚か描いたら、残りは淡彩の色面に任せます。線を減らすからこそ画面にゆとりが生まれ、手描きの勢いも残るんです。古い椅子を描くときも同じです。背もたれは全部描いて、脚はさっと流します。",
+    "trick_prompt": "アイボリーの手漉き紙を地に、主体を支える低彩度で不定形の色面を1つ敷く。濃い色のクレヨンでゆるいスケッチの線を描き、うっすらとリソグラフの粒子を乗せる。隅に小さなタイプライター書体の短い英語の注記を置き、大きな余白を残す。",
+    "when": "色調がやわらかく、輪郭がのびやかな写真に向いています。葉のついた花、池、山道を歩く後ろ姿などです。",
+    "tagline": "アイボリーの手漉き紙に濃い色のクレヨンで、写真の中でいちばん記憶にとどめたいひと筆を残します。",
     "look": "写真からは見分けに必要な特徴だけを残し、簡潔でゆるい濃色クレヨンのスケッチで描き直します。筆致は不完全で少し描き直しの重なりがありますが、比率、向き、姿勢は正確です。主役の下には、写真全体の色調に呼応する不規則で彩度の低い色面が一つ敷かれ、主役を支えるだけの役割をします。地は質感のある生成りの手漉き紙で、うっすらリソグラフの粒子があり、静かで灰みがかり、少し懐かしく、余白は大きくとられます。文字は短い英単語や短い句を数個、小さく少し印字のずれたタイプライター書体で、個人的なメモのように置きます。",
-    "traits": ["濃色クレヨン", "生成りの手漉き紙", "不規則な低彩度の色面", "リソグラフの粒子", "たっぷりの余白", "タイプライターの注記"],
+    "traits": ["濃い色のクレヨン", "アイボリーの手漉き紙", "低彩度で不定形の色面", "リソグラフの粒子", "大きな余白", "タイプライター書体の注記"],
     "good": [
       "輪郭が簡単で姿勢がはっきりした主役：座っている猫、椅子、後ろ姿",
       "静かな日用品：カップ、止めてある自転車、デスクランプ",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "어두운 크레용 스케치",
-    "tagline": "사진에서 가장 기억할 만한 한 획을 미색 한지 위에 짙은 크레용으로 남깁니다.",
+    "name": "불규칙 담채 · 짙은 크레용 스케치 · 옷장 향기 태그",
+    "old_name": "어두운 크레용 스케치",
+    "open": "아이보리 종이에 가장자리가 거친 불규칙 담채 색면을 하나 칠하고, 검은 크레용으로 꽃과 산을 느슨하게 스케치해요. 구석엔 타자기체 영어를 몇 줄 얹어 두어요.",
+    "points": [
+      {
+        "title": "꽃봉오리도 줄기도 밖으로",
+        "text": "노란 장미 그림을 보면 연노란 회색 바탕색이 꽃을 다 감싸지 않았어요. 오른쪽 꽃봉오리가 색면 밖으로 삐죽 나와 있고, 왼쪽 아래 줄기도 흰 종이 위까지 뻗어 있어요. 이렇게 경계를 넘으니 꽃가지가 틀에 갇힌 게 아니라 종이에서 바로 자라난 것처럼 보여요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "진지한 타자기, 게으른 크레용",
+        "text": "모네의 수련 그림에선 수련 잎이 검은 크레용으로 그은 거친 가로선이고, 선도 듬성듬성 끊겨 있어요. 그런데 위쪽에는 화가의 풀네임과 명언을 타자기로 쳐 놓았어요. 글자는 진지한 인용문 같은데 연못은 선 몇 개로 대충 그려 둬서, 나란히 두니 오히려 꽤 재미있어요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "원본 지시문에 '멈춘 선'이라는 말이 있는데, 알아볼 만큼만 그리고 거기서 손을 뗀다는 뜻이에요. 꽃잎도 몇 장만 선으로 따고, 나머지는 색면이 알아서 채워 주게 둬요. 선이 줄어야 그림에 숨통이 트이고, 손그림의 생동감도 살아나요. 낡은 의자를 그릴 때도 똑같아요. 등받이는 다 그리고, 다리는 쓱 스쳐 지나가듯 넘기는 거예요.",
+    "trick_prompt": "아이보리 수제 종이 바탕, 저채도 불규칙 담채 색면 하나를 깔아 피사체를 받침; 느슨한 짙은 크레용 스케치 선, 은은한 리소그래프 입자감; 구석에 작은 타자기체로 짧은 영어 메모 배치, 넓은 여백 유지.",
+    "when": "색감이 부드럽고 윤곽이 여유롭게 뻗은 사진에 잘 어울려요. 잎이 달린 꽃이나 연못, 산길을 걷는 뒷모습 같은 사진 말이에요.",
+    "tagline": "아이보리 수제 종이에 짙은 색 크레용으로 사진 속 가장 기억할 만한 선 하나를 남깁니다.",
     "look": "사진에서 알아보는 데 꼭 필요한 특징만 남겨 간결하고 느슨한 짙은 색 크레용 스케치로 다시 그립니다. 획은 완벽하지 않고 고쳐 그은 겹침이 조금 있지만 비율, 방향, 자세는 정확합니다. 주인공 아래에는 원래 사진의 전체 색조와 어울리는 불규칙한 저채도 색면 하나가 깔려 주인공을 받치는 역할만 합니다. 바탕은 결이 있는 미색 수제 종이에 옅은 리소그래프 입자가 있어 조용하고 회색빛이 돌며 조금 아련하고, 여백이 넓습니다. 글자는 짧은 영어 단어나 구절 몇 개를 작고 살짝 인쇄가 어긋난 타자기 서체로, 개인 메모처럼 놓습니다.",
-    "traits": ["짙은 크레용", "미색 수제 종이", "불규칙한 저채도 색면", "리소그래프 입자", "넓은 여백", "타자기 메모"],
+    "traits": ["짙은 색 크레용", "아이보리 수제 종이", "불규칙한 저채도 색면", "리소그래프 입자감", "넓은 여백", "타자기체 메모"],
     "good": [
       "윤곽이 단순하고 자세가 분명한 주인공: 앉아 있는 고양이, 의자, 뒷모습",
       "조용한 일상 사물: 컵, 세워 둔 자전거, 탁상 스탠드",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "رسم بأقلام شمعية داكنة",
-    "tagline": "يترك الأثر الأجدر بالتذكّر من صورتك بقلم شمعي داكن على ورق يدوي بلون الأبيض المائل إلى الكريم.",
+    "name": "مسحة لونية غير منتظمة · تخطيط بقلم شمعي داكن · معطر خزانة",
+    "old_name": "رسم بأقلام شمعية داكنة",
+    "open": "على ورق عاجي، تُفرش مسحة لونية خفيفة بحواف خشنة، ثم تُرسم الزهور والجبال بخطوط حرة من قلم شمعي أسود. وفي الزاوية تُطبع بضعة أسطر إنجليزية بحروف آلة كاتبة.",
+    "points": [
+      {
+        "title": "البرعم والساق خرجا عن حدود اللون",
+        "text": "في صورة الورود الصفراء، لم تحط المسحة الرمادية المصفرة الفاتحة بالزهور تماماً. خرج البرعم الأيمن عن حدود اللون، وامتدت الساق أسفل اليسار إلى الورق الأبيض. بهذا التجاوز، لا يبدو الغصن محصوراً داخل إطار، بل كأنه ينمو مباشرةً على الورق.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "الآلة الكاتبة جادة، والقلم الشمعي كسول",
+        "text": "في صورة «زنابق الماء»، رُسمت أوراق الزنبق بخطوط أفقية خشنة ومتقطعة بقلم شمعي أسود. لكن في الأعلى، طُبع الاسم الكامل للرسام وإحدى مقولاته الشهيرة بحروف آلة كاتبة. الكلمات تبدو كاقتباس رسمي جاد، بينما اكتفت البركة ببضعة خطوط عابرة، وهذا التناقض يجعل اللوحة طريفة.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "في الموجّه الأصلي عبارة اسمها «التوقف المقصود»، وتعني أن ترفع القلم فور أن يصبح الشكل واضحاً للعين. ارسم بضع بتلات فقط، واترك للمسحة اللونية أن تكمل الباقي. كلما قلّت الخطوط، تنفّست اللوحة واحتفظت بحيوية الرسم اليدوي. الأمر نفسه ينطبق على كرسي قديم: ارسم ظهره كاملاً، ومرّر القلم على الأرجل بخفة.",
+    "trick_prompt": "خلفية من ورق يدوي عاجي اللون، تُفرش عليها مسحة لونية واحدة غير منتظمة ومنخفضة التشبع تسند العنصر الرئيسي؛ تخطيط بقلم شمعي داكن بخطوط حرة وعفوية، مع حبيبات ريزوغراف خافتة؛ ملاحظة إنجليزية قصيرة في الزاوية بحروف آلة كاتبة صغيرة، مع ترك فراغ واسع.",
+    "when": "تناسب الصور ذات الألوان الهادئة والخطوط الخارجية المنسابة: زهرة بأوراقها، أو بركة ماء، أو شخص من الخلف على طريق جبلي.",
+    "tagline": "يترك الأثر الأجدر بالتذكّر من صورتك، بقلم شمعي داكن على ورق يدوي عاجي اللون.",
     "look": "لا يُبقى إلا على السمات الأساسية التي يُعرف بها العنصر، ويُعاد رسمها بقلم شمعي داكن في رسم سريع بسيط ومرتخٍ، ضرباته غير كاملة وفيها تصحيحات متكررة قليلة، مع بقاء النسب والاتجاه والوضعية دقيقة. تحت العنصر بقعة لونية واحدة غير منتظمة خافتة التشبّع، تتجاوب مع النبرة العامة للصورة ولا وظيفة لها إلا حمله. الأرضية ورق يدوي محبّب بلون الأبيض المائل إلى الكريم، مع حبيبات ريزوغراف خفيفة: هادئة ومائلة إلى الرمادي وفيها حنين خفيف، ومساحات فارغة واسعة. والنص بضع كلمات أو عبارات إنجليزية قصيرة بحرف آلة كاتبة صغير فيه انحرافات طباعية طفيفة، كملاحظات شخصية.",
-    "traits": ["قلم شمعي داكن", "ورق يدوي فاتح", "بقعة لونية خافتة غير منتظمة", "حبيبات ريزوغراف", "فراغ واسع", "ملاحظات بالآلة الكاتبة"],
+    "traits": ["قلم شمعي داكن", "ورق يدوي عاجي اللون", "مسحة لونية غير منتظمة ومنخفضة التشبع", "حبيبات ريزوغراف", "فراغ واسع", "ملاحظات بحروف آلة كاتبة"],
     "good": [
       "عناصر بسيطة المحيط واضحة الوضعية: قطة جالسة، كرسي، شخص من الخلف",
       "أشياء يومية هادئة: فنجان، دراجة مركونة، مصباح مكتب",

@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-075"
   short_description: "不规则淡彩·深色蜡笔速写·衣柜香片：在米白手工纸和一块柔和色域上，用深色蜡笔留下照片最值得记住的一笔"
-  default_prompt: "Use $xxd-panel-075 to turn my photo into Dark Crayon Sketch artwork."
+  default_prompt: "Use $xxd-panel-075 to turn my photo into Irregular Pale Wash artwork."
 
 policy:
   allow_implicit_invocation: true

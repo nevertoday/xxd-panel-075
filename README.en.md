@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 075｜Dark Crayon Sketch
+# XXD Panel 075｜Irregular Pale Wash · Dark Crayon Sketch · Wardrobe Sachet
 
 **Leaves the one mark worth remembering from your photo in dark crayon on off-white handmade paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A rough-edged pale wash lies on ivory paper, with flowers and mountains loosely sketched in black crayon. A few lines of typewriter text sit in the corner.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The bud and stem step outside"><br><strong>The bud and stem step outside</strong><br>In the yellow-rose illustration, the pale yellow-grey wash does not quite cover everything. The bud on the right pokes out beyond the patch, and the stem at the bottom left reaches onto the bare paper. Stepping over the edge like that keeps the branch from feeling boxed in, so it looks as though it is growing right on the paper.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Serious typewriter, lazy crayon"><br><strong>Serious typewriter, lazy crayon</strong><br>In Monet's Water Lilies, the lily pads are just rough, broken horizontal lines in black crayon. Above them, though, the painter's full name and a quote appear in typewriter lettering. Formal, bookish typewriter text sitting above a pond dashed off in a few lazy strokes makes for an unexpectedly funny pairing.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The original brief uses the phrase “deliberate stopping”, meaning you put the pen down as soon as a shape is recognisable. Sketch a handful of petals and let the wash do the rest. Fewer lines loosen the whole page and keep the punch of a hand-drawn sketch. Try the same on an old chair: finish the backrest, then just hint at the legs.
+
+Copy this line:
+
+> Ivory handmade paper ground with a low-saturation, irregular wash patch supporting the subject; loose dark crayon sketch outlines with a faint Risograph grain; a short, small typewriter note in English in the corner, with generous whitespace.
+
+**When to use it:** Suits photos with soft tones and open, relaxed outlines: flowers with leaves, a pond, or someone seen from behind on a mountain path.
+
+**Formerly:** Dark Crayon Sketch<br>**Keywords:** Dark crayon · Off-white handmade paper · Irregular muted colour patch · Risograph grain · Generous whitespace · Typewriter notes
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 075 prompt.
 
-- **What it looks like:** Only the key identifying features are kept and redrawn in a loose, simple dark crayon sketch with imperfect strokes and a few repeated corrections, while proportion, direction and pose stay accurate. Under the subject lies one irregular, low-saturation colour patch that echoes the photo's overall tone and simply holds it up. The ground is textured off-white handmade paper with faint Risograph grain: quiet, muted and a little nostalgic, with large empty areas. The text is a few short English words or phrases in small, slightly misprinted typewriter type, like private notes.
-- **Keywords:** Dark crayon · Off-white handmade paper · Irregular muted colour patch · Risograph grain · Generous whitespace · Typewriter notes
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
